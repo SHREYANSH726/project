@@ -1,0 +1,14 @@
+.details {
+  display: flex;
+  gap: 40px;
+  padding: 40px;
+}
+
+.details img {
+  width: 300px;
+}
+
+.details button {
+  margin-top: 15px;
+  padding: 10px;
+}
